@@ -1,7 +1,7 @@
 const TMDB_ID = "333643";
 
 const EPISODES = {
-  "1:1": "https://0807.st/epiNrPV.mp4",
+  "1:1": "https://github.com/i-dont-know-username/ibraflix-nuvio-addon/releases/download/series/copy_11EC7F8A-3587-475D-82A5-9AD371D098C2.mov",
   // Add future episodes: "1:2": "https://...", "2:1": "https://..."
 };
 
