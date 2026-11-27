@@ -9,7 +9,7 @@
       "description": "Official Ibraflix Productions provider for Supernatural Powers",
       "version": "1.0.0",
       "author": "Ibraflix Productions",
-      "supportedTypes": ["tv"],
+      "supportedTypes": ["series"],
       "filename": "providers/ibraflix.js",
       "enabled": true,
       "contentLanguage": ["en"]
